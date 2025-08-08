@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmet Akif Arslan - FullStack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">Ahmet Akif</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav class="navbar" id="navbar">
+      <a href="#" class="active" data-tr="nav.home" data-section="home">Anasayfa</a>
+      <a href="#" data-tr="nav.about" data-section="about">Hakkımda</a>
+      <a href="#" data-tr="nav.projects" data-section="projects">Projeler</a>
+      <a href="#" data-tr="nav.contact" data-section="contact">İletişim</a>
+    </nav>
+    <button class="lang-toggle" onclick="toggleLanguage()">EN</button>
+  </header>
+
+  <section class="home">
+    <div class="text-side">
+      <h1 data-tr="hero.heading">Merhabalar, Ben Ahmet Akif Arslan</h1>
+      <h2 data-tr="hero.subheading">FullStack Developer</h2>
+      <p data-tr="hero.text">
+        Merhabalar, ben Ahmet Akif Arslan. 2025 yılından beri, kurucusu olduğum Akif Dijital Pazarlama Ajansında profesyonel olarak çalışmaktayım. Ajansımız, müşterilerimize Web Tasarım, Sosyal Medya Danışmanlığı, Sosyal Medya Reklamları, Google Ads Hizmeti, Google Harita Seo Hizmeti, Grafik Tasarım ve Dijital Pazarlama Uzmanlığı alanında profesyonel hizmetler sunmaktadır.
+      </p>
+      <a href="#iletisim" class="cta-btn" data-tr="hero.button">Benimle Çalışmak İster Misiniz? Hadi Konuşalım</a>
+    </div>
+
+    <div class="image-side">
+      <img src="home.jpg" alt="Ahmet Akif Arslan" />
+    </div>
+
+    <div class="home-sci">
+      <a href="https://www.instagram.com/lakifyll/" target="_blank" rel="noopener noreferrer"><i class='bx bxl-instagram'></i></a>
+      <a href="https://www.linkedin.com/in/ahmet-akif-arslan-241a31343/" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
+      <a href="https://x.com/fsdevopakif" target="_blank" rel="noopener noreferrer"><i class='bx bxl-twitter'></i></a>
+    </div>
+  </section>
+
+  <!-- Hakkımda Section -->
+  <section class="about" id="about" style="display: none;">
+    <div class="text-side">
+      <h1 data-tr="about.heading">Hakkımda</h1>
+      <h2 data-tr="about.subheading">FullStack Developer & Dijital Pazarlama Uzmanı</h2>
+      <p data-tr="about.text">
+        Merhabalar, ben Ahmet Akif Arslan. 2025 yılından beri, kurucusu olduğum Akif Dijital Pazarlama Ajansında profesyonel olarak çalışmaktayım. Ajansımız, müşterilerimize Web Tasarım, Sosyal Medya Danışmanlığı, Sosyal Medya Reklamları, Google Ads Hizmeti, Google Harita Seo Hizmeti, Grafik Tasarım ve Dijital Pazarlama Uzmanlığı alanında profesyonel hizmetler sunmaktadır.
+      </p>
+    </div>
+
+    <div class="home-sci">
+      <a href="https://www.instagram.com/lakifyll/" target="_blank" rel="noopener noreferrer"><i class='bx bxl-instagram'></i></a>
+      <a href="https://www.linkedin.com/in/ahmet-akif-arslan-241a31343/" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
+      <a href="https://x.com/fsdevopakif" target="_blank" rel="noopener noreferrer"><i class='bx bxl-twitter'></i></a>
+    </div>
+  </section>
+
+  <script>
+    const translations = {
+      en: {
+        "nav.home": "Home",
+        "nav.about": "About",
+        "nav.projects": "Projects",
+        "nav.contact": "Contact",
+        "hero.heading": "Hello, I'm Ahmet Akif Arslan",
+        "hero.subheading": "FullStack Developer",
+        "hero.text": "Hello, I'm Ahmet Akif Arslan. Since 2025, I have been working professionally at Akif Digital Marketing Agency, which I founded. Our agency offers professional services in Web Design, Social Media Consultancy, Social Media Advertising, Google Ads Services, Google Maps SEO, Graphic Design, and Digital Marketing Expertise.",
+        "hero.button": "Would you like to work with me? Let's talk",
+        "about.heading": "About Me",
+        "about.subheading": "FullStack Developer & Digital Marketing Specialist",
+        "about.text": "Hello, I'm Ahmet Akif Arslan. Since 2025, I have been working professionally at Akif Digital Marketing Agency, which I founded. Our agency offers professional services in Web Design, Social Media Consultancy, Social Media Advertising, Google Ads Services, Google Maps SEO, Graphic Design, and Digital Marketing Expertise.",
+        "about.button": "Would you like to work with me? Let's talk"
+      },
+      tr: {
+        "nav.home": "Anasayfa",
+        "nav.about": "Hakkımda",
+        "nav.projects": "Projeler",
+        "nav.contact": "İletişim",
+        "hero.heading": "Merhabalar, Ben Ahmet Akif Arslan",
+        "hero.subheading": "FullStack Developer",
+        "hero.text": "Merhabalar, ben Ahmet Akif Arslan. 2025 yılından beri, kurucusu olduğum Akif Dijital Pazarlama Ajansında profesyonel olarak çalışmaktayım. Ajansımız, müşterilerimize Web Tasarım, Sosyal Medya Danışmanlığı, Sosyal Medya Reklamları, Google Ads Hizmeti, Google Harita Seo Hizmeti, Grafik Tasarım ve Dijital Pazarlama Uzmanlığı alanında profesyonel hizmetler sunmaktadır.",
+        "hero.button": "Benimle Çalışmak İster Misiniz? Hadi Konuşalım",
+        "about.heading": "Hakkımda",
+        "about.subheading": "FullStack Developer & Dijital Pazarlama Uzmanı",
+        "about.text": "Merhabalar, ben Ahmet Akif Arslan. 2025 yılından beri, kurucusu olduğum Akif Dijital Pazarlama Ajansında profesyonel olarak çalışmaktayım. Ajansımız, müşterilerimize Web Tasarım, Sosyal Medya Danışmanlığı, Sosyal Medya Reklamları, Google Ads Hizmeti, Google Harita Seo Hizmeti, Grafik Tasarım ve Dijital Pazarlama Uzmanlığı alanında profesyonel hizmetler sunmaktadır.",
+        "about.button": "Benimle Çalışmak İster Misiniz? Hadi Konuşalım"
+      }
+    };
+
+    let currentLang = "tr";
+
+    function toggleLanguage() {
+      currentLang = currentLang === "tr" ? "en" : "tr";
+      document.querySelector(".lang-toggle").textContent = currentLang === "tr" ? "EN" : "TR";
+
+      document.querySelectorAll("[data-tr]").forEach(el => {
+        const key = el.getAttribute("data-tr");
+        el.textContent = translations[currentLang][key];
+      });
+    }
+
+    function toggleMenu() {
+      const navbar = document.getElementById('navbar');
+      const hamburger = document.querySelector('.hamburger');
+      
+      navbar.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    }
+
+    // Menü linklerine tıklandığında menüyü kapat
+    document.querySelectorAll('.navbar a').forEach(link => {
+      link.addEventListener('click', () => {
+        const navbar = document.getElementById('navbar');
+        const hamburger = document.querySelector('.hamburger');
+        navbar.classList.remove('active');
+        hamburger.classList.remove('active');
+      });
+    });
+
+    // Sayfa geçişleri
+    function showSection(sectionName) {
+      // Tüm section'ları gizle
+      document.querySelectorAll('section').forEach(section => {
+        section.style.display = 'none';
+      });
+      
+      // Aktif section'ı göster
+      const activeSection = document.querySelector('.' + sectionName);
+      if (activeSection) {
+        activeSection.style.display = 'flex';
+      }
+      
+      // Menü aktif durumunu güncelle
+      document.querySelectorAll('.navbar a').forEach(link => {
+        link.classList.remove('active');
+      });
+      
+      // Tıklanan linki aktif yap
+      event.target.classList.add('active');
+    }
+
+    // Menü linklerine click event ekle
+    document.querySelectorAll('.navbar a').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const section = link.getAttribute('data-section');
+        if (section) {
+          showSection(section);
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
